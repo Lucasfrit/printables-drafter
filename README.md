@@ -103,6 +103,15 @@ All DOM selectors live in [scripts/selectors.json](./scripts/selectors.json). If
 ```
 Inspect `~/.printables-uploader/form_map.json` and update `scripts/selectors.json` without needing to rewrite the uploader logic.
 
+## Printables Terms & Design Scope
+
+This tool is built to stay within normal, personal use of Printables.com (see Prusa's [Terms of Service of Printables.com](https://www.prusa3d.com/page/terms-of-service-of-printables-com_231249/) and [General Terms and Conditions of Use](https://www.prusa3d.com/page/general-terms-and-conditions-of-use-of-the-prusa-websites_231226/)):
+
+- **Draft-only, single model:** Never auto-publishes and does not include bulk/mass-upload features. You review and publish every draft yourself.
+- **No scraping or anti-bot bypass:** Uses a standard Chrome session with your own login. It never scrapes other users' content or bypasses login/Cloudflare checks — if verification is needed, the Chrome window opens for you to handle it manually.
+- **No duplicate uploads:** Saves and reuses `draft_url` on updates, skipping files and photos already on the draft.
+- **Transparency fields included:** Supports Printables' `ai_generated`, `authorship`/`remix_urls`, `nsfw`, and `political` fields. You remain responsible for owning/licensing your files and labeling AI-generated geometry accurately.
+
 ## Credits
 
 - Built with [Playwright](https://playwright.dev/) and [uv](https://docs.astral.sh/uv/).

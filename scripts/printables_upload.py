@@ -286,7 +286,7 @@ def launch_chrome(playwright: Any, background: bool = False):
     STATE_DIR.mkdir(parents=True, exist_ok=True)
     CHROME_PROFILE_DIR.mkdir(parents=True, exist_ok=True)
 
-    args = ["--disable-blink-features=AutomationControlled"]
+    args: list[str] = []
     if background:
         args.append("--window-position=-32000,-32000")
 
