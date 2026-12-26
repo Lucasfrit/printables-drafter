@@ -1,4 +1,4 @@
-# printables-draft-skill
+# printables-drafter
 
 A lightweight, low-token CLI and Agent Skill for uploading 3D models to **Printables.com** as ready-to-review **Drafts** from a local `printables.json` manifest.
 
