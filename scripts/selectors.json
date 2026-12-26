@@ -1,0 +1,78 @@
+{
+  "_comment": "Calibrated against live Printables.com /model/create DOM. Run `printables.sh inspect` to refresh if Printables updates its UI.",
+  "create_url": "https://www.printables.com/model/create",
+  "fields": {
+    "files_dropzone": [
+      "input[type='file'][id^='files-upload-box-']"
+    ],
+    "title": [
+      "input[id^='f-name-']",
+      "input[placeholder='Descriptive names are better']"
+    ],
+    "summary": [
+      "textarea[id^='f-summary-']",
+      "textarea[placeholder='Enter short summary about the model']"
+    ],
+    "category_trigger": [
+      "button[id^='f-category-']"
+    ],
+    "dropdown_option": "button.option",
+    "tags_input": [
+      "input[id^='f-tags-']"
+    ],
+    "description": [
+      "div.tiptap.ProseMirror[contenteditable='true']",
+      ".ProseMirror[contenteditable='true']"
+    ],
+    "license_trigger": [
+      "button[id^='f-license-']"
+    ],
+    "remix_url_input": [
+      "input#remix-parent-search-input"
+    ],
+    "remix_link_button": [
+      "button:has-text('Link')"
+    ],
+    "save_draft_button": [
+      "button:has-text('SAVE DRAFT')",
+      "button:has-text('Save draft')"
+    ]
+  },
+  "radio_labels": {
+    "authorship": {
+      "original": "Original model – I made it",
+      "remix": "Remix or variation of another model.",
+      "reupload": "Reupload of another model – respecting original license."
+    },
+    "ai_generated": {
+      "true": "Yes — AI-assisted creation",
+      "false": "No — fully human-made"
+    }
+  },
+  "checkbox_labels": {
+    "nsfw": "NSFW content for adults only",
+    "political": "Political Content"
+  },
+  "license_aliases": {
+    "CC0": "Creative Commons — Public Domain",
+    "Public Domain": "Creative Commons — Public Domain",
+    "CC BY": "Creative Commons — Attribution",
+    "CC BY 4.0": "Creative Commons — Attribution",
+    "CC BY-SA": "Creative Commons — Attribution — Share Alike",
+    "CC BY-SA 4.0": "Creative Commons — Attribution — Share Alike",
+    "CC BY-ND": "Creative Commons — Attribution — NoDerivatives",
+    "CC BY-ND 4.0": "Creative Commons — Attribution — NoDerivatives",
+    "CC BY-NC": "Creative Commons — Attribution — Noncommercial",
+    "CC BY-NC 4.0": "Creative Commons — Attribution — Noncommercial",
+    "CC BY-NC-SA": "Creative Commons — Attribution — Noncommercial — Share Alike",
+    "CC BY-NC-SA 4.0": "Creative Commons — Attribution — Noncommercial — Share Alike",
+    "CC BY-NC-ND": "Creative Commons — Attribution — Noncommercial — NoDerivatives",
+    "CC BY-NC-ND 4.0": "Creative Commons — Attribution — Noncommercial — NoDerivatives",
+    "GPLv2": "GNU General Public License v2.0",
+    "GPLv3": "GNU General Public License v3.0",
+    "GPL": "GNU General Public License v3.0",
+    "LGPL": "GNU Lesser General Public License",
+    "BSD": "BSD License",
+    "Apache 2.0": "Apache License 2.0"
+  }
+}

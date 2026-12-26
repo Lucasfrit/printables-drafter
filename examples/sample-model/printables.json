@@ -1,0 +1,21 @@
+{
+  "title": "Sample Desk Cable Clip",
+  "summary": "Simple snap-on cable clip for desks up to 25 mm thick.",
+  "category": "Tools",
+  "license": "CC BY-SA 4.0",
+  "description": "A minimal example manifest showing the fields supported by `printables.sh`.\n\n- Replace the file paths below with your own `.stl`/`.3mf`/`.png` files.\n- Any optional field can be omitted or left empty.",
+  "tags": [
+    "cable",
+    "organizer",
+    "desk",
+    "clip"
+  ],
+  "authorship": "original",
+  "remix_urls": [],
+  "ai_generated": false,
+  "nsfw": false,
+  "political": false,
+  "images": [],
+  "files": [],
+  "draft_url": ""
+}
