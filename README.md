@@ -4,6 +4,8 @@ A lightweight, low-token CLI and Agent Skill for uploading 3D models to **Printa
 
 > **Disclaimer:** Unofficial community tool. Not affiliated with, endorsed by, or connected to Prusa Research a.s. or Printables.com. Always follow Printables' Terms & Conditions (no scraping, duplicate uploads, spam, or undeclared AI content).
 
+![Manifest and CLI upload workflow](./docs/demo-cli.png)
+
 ## Why?
 
 Printables does not offer a public write API for uploading models. Driving the web UI interactively through an AI browser agent works, but burns tens of thousands of tokens per upload on screenshots and DOM loops.
@@ -69,6 +71,13 @@ Opening https://www.printables.com/model/create (background) ...
 ```
 
 `draft_url` is written back to `printables.json` so subsequent `upload` runs update the same draft unless `--new` is passed. (To replace a file with the same filename, delete the old file on Printables first or rename the new file.)
+
+<details>
+<summary>Screenshot: Printables form filled automatically from <code>examples/sample-model/printables.json</code></summary>
+
+![Filled Printables Create Model form](./docs/demo-form.png)
+
+</details>
 
 ### Useful flags
 | Flag | Description |
